@@ -2,6 +2,8 @@
 
 # 装出名堂 · Pretend to Be Famous
 
+**[▶ 实机演示 · 50 秒 · MP4](https://raw.githubusercontent.com/onybrt-sketch/pretend-to-be-famous/main/videos/gameplay.mp4)**
+
 **如果只有 60 秒，你能把朋友精心布置的房间拆成什么样？**
 
 一款 3D 装修派对游戏。你可以独自搭建一间理想的小屋，也能和朋友们按同一个主题各自装修、匿名打分。得分最低的房间，就是这一轮的拆房现场。
