@@ -2,7 +2,7 @@
 
 # 装出名堂 · Pretend to Be Famous
 
-**[▶ 实机演示 · 50 秒 · MP4](https://raw.githubusercontent.com/onybrt-sketch/pretend-to-be-famous/main/videos/gameplay.mp4)**
+**[▶ 实机演示 · 60 秒 · MP4](https://raw.githubusercontent.com/onybrt-sketch/pretend-to-be-famous/main/videos/gameplay.mp4)**
 
 **如果只有 60 秒，你能把朋友精心布置的房间拆成什么样？**
 
