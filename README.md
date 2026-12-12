@@ -6,6 +6,10 @@
 
 **Windows**　·　自由搭建　·　人机对战　·　2–4 人局域网联机
 
+**[下载 Windows 游戏包 · 953 MB](https://github.com/onybrt-sketch/pretend-to-be-famous/releases/download/hourglass-windows/Pretend-to-be-Famous-Windows.7z)**　｜　[沙漏回溯版说明](https://github.com/onybrt-sketch/pretend-to-be-famous/releases/tag/hourglass-windows)
+
+完整解压后，双击 `LiquidRoom.exe` 即可游玩，无需安装 Unity。
+
 ![自由搭建全景，房间设有独立卧室、客厅和阅读角，右侧是家具目录](screenshots/build.jpg)
 
 ## 先挑主题，再各显身手
